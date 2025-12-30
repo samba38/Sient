@@ -1,0 +1,11 @@
+
+.nested-items-container{
+    background-color: grey;
+    margin-left: 40px;
+    display: flex;
+    
+}
+
+.nested-items-values{
+    color: white;
+}
